@@ -40,8 +40,8 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .hero{position:relative;padding:36px 0 40px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:-20% -30% auto;height:120%;background:radial-gradient(50% 45% at 70% 55%,rgba(98,82,255,.38),transparent 70%),radial-gradient(40% 35% at 20% 30%,rgba(61,107,255,.22),transparent 70%);pointer-events:none}
 .hero .wrap{position:relative;display:grid;gap:28px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 7px 8px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.04);font-size:13px;color:var(--mute);width:max-content}
-.pill b{background:var(--yellow);color:#111;border-radius:99px;padding:2px 8px;font-size:12px;font-weight:800}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border:1px solid rgba(255,225,77,.35);border-radius:99px;background:rgba(255,225,77,.07);font-size:14px;color:#d9dbea;max-width:100%;flex-wrap:wrap}
+.pill b{background:var(--yellow);color:#111;border-radius:99px;padding:6px 14px;font-size:16px;font-weight:900;letter-spacing:-.01em;box-shadow:0 0 0 4px rgba(255,225,77,.15),0 6px 24px -4px rgba(255,225,77,.55)}
 h1{font-size:clamp(34px,9.6vw,60px);line-height:1.14;letter-spacing:-.035em;margin:16px 0 0;font-weight:800}
 h1 .hl{position:relative;display:inline-block}
 h1 .hl::after{content:"";position:absolute;left:-2px;right:-2px;bottom:.08em;height:.36em;background:var(--grad);opacity:.35;border-radius:4px;z-index:-1}
@@ -71,14 +71,16 @@ h1 .hl::after{content:"";position:absolute;left:-2px;right:-2px;bottom:.08em;hei
 .flow{border-block:1px solid var(--line);background:var(--bg2)}
 .flow .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;padding-block:18px}
 .flow div{padding:4px 2px}
-.flow b{display:block;font-size:clamp(20px,5.6vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.2}
-.flow span{font-size:13px;color:var(--mute)}
+.flow{border-top:2px solid rgba(255,225,77,.55)}
+.flow b{display:block;font-size:clamp(24px,6.6vw,38px);font-weight:900;letter-spacing:-.03em;line-height:1.2;color:var(--yellow);text-shadow:0 0 24px rgba(255,225,77,.35)}
+.flow span{font-size:14px;color:#e4e6f2;font-weight:600}
 .flow div+div{border-left:1px solid var(--line)}
 
 /* feature sections */
 .feat{padding:72px 0 8px}
 .feat .wrap{display:grid;gap:32px;align-items:center}
-.tag{display:inline-block;font-size:14px;font-weight:800;color:#8fa2ff}
+.tag{display:inline-flex;align-items:baseline;gap:10px;font-size:clamp(22px,5.6vw,28px);font-weight:800;color:#fff;letter-spacing:-.02em}
+.tag i{font-style:normal;font-size:1.25em;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:clamp(28px,7.4vw,44px);line-height:1.2;letter-spacing:-.03em;margin:8px 0 0;font-weight:800}
 .feat p{color:var(--mute);margin:14px 0 0;font-size:17px}
 .points{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
@@ -208,34 +210,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="pill"><b>학생 평생 무료</b>2027 출시 · 사전신청 중</span>
+      <span class="pill"><b>학생 평생 무료</b>2027년 출시, 지금 사전신청 중</span>
       <h1><span class="hl grad">3초</span> 만에 포트폴리오 만들고,<br><span class="hl grad">24시간</span> 안에 채용 제안 받으세요.</h1>
-      <p class="lead">논문, 프로젝트, 학회, 수상. 스펙이 생길 때마다 적기만 하면 AI가 카드로 정리해요. 쌓인 카드를 보고 기업 HR 담당자가 먼저 연락해요.</p>
+      <p class="lead">스펙이 생길 때마다 적기만 하면 AI가 카드로 정리해요. 쌓인 카드를 보고 기업 HR 담당자가 먼저 연락해요.</p>
       <a class="cta" href="#join">출시 초대장 먼저 받기
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="note">이름과 이메일만 남기면 끝. 30초면 돼요.</div>
     </div>
     <div class="stage" aria-hidden="true">
-      <div class="chip c1"><i>+1</i><span><small>방금 정리됨 · 논문</small><strong>강화학습 기반 경로 최적화</strong></span></div>
+      <div class="chip c1"><i>+1</i><span><small>방금 정리된 논문</small><strong>강화학습 기반 경로 최적화</strong></span></div>
       <div class="phone"><img src="img/card.webp" alt="" width="375" height="790" fetchpriority="high"></div>
       <div class="chip c2"><i>AI</i><span><small>카드 완성</small><strong>탐색 시간 18% 단축</strong></span></div>
-      <div class="chip c3"><i>N</i><span><small>새 포지션 제안 도착</small><strong>넥스트로보틱스 · 연구개발 인턴</strong></span></div>
+      <div class="chip c3"><i>N</i><span><small>새 포지션 제안 도착</small><strong>넥스트로보틱스 연구개발 인턴</strong></span></div>
     </div>
   </div>
 </section>
 
 <section class="flow" aria-label="핵심 가치">
   <div class="wrap">
-    <div><b class="grad">3초</b><span>포트폴리오 기록</span></div>
-    <div><b class="grad">24시간</b><span>채용 제안</span></div>
-    <div><b class="grad">1년 내내</b><span>커리어 커뮤니티</span></div>
+    <div><b>3초</b><span>포트폴리오 기록</span></div>
+    <div><b>24시간</b><span>채용 제안</span></div>
+    <div><b>1년 내내</b><span>커리어 커뮤니티</span></div>
   </div>
 </section>
 
 <section class="feat" id="record">
   <div class="wrap">
     <div class="txt reveal">
-      <span class="tag">기록</span>
+      <span class="tag"><i>1</i>기록</span>
       <h2>스펙이 생길 때마다<br>카드로 쌓여요</h2>
       <p>논문, 프로젝트, 동아리, 수상까지 적기만 하면<br>AI가 바로 정리해줘요</p>
       <div class="types"><span>논문</span><span>프로젝트</span><span>동아리</span><span>수상</span><span>학회 발표</span><span>연구실</span><span>실무 경력</span></div>
@@ -252,7 +253,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
 <section class="feat rev" id="offer">
   <div class="wrap">
     <div class="txt reveal">
-      <span class="tag">제안</span>
+      <span class="tag"><i>2</i>제안</span>
       <h2>기업이 수시로<br>내 카드를 넘겨봐요</h2>
       <p>내 프로필이 마음에 든 HR 담당자가 먼저 제안해요</p>
       <ul class="points">
@@ -272,7 +273,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
 <section class="feat" id="community">
   <div class="wrap">
     <div class="txt reveal">
-      <span class="tag">커뮤니티</span>
+      <span class="tag"><i>3</i>커뮤니티</span>
       <h2>혼자 고민하지 마세요,<br>같이 걷는 사람들이 있어요</h2>
       <p>맞춤 공고 추천에, 현업 선배와 동료를 만나는 커리어 행사까지</p>
       <ul class="points">
@@ -311,7 +312,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
               <label><input type="radio" name="level" value="학부"><span>학부</span></label>
               <label><input type="radio" name="level" value="석사"><span>석사</span></label>
               <label><input type="radio" name="level" value="박사"><span>박사</span></label>
-              <label><input type="radio" name="level" value="졸업·기타"><span>졸업·기타</span></label>
+              <label><input type="radio" name="level" value="졸업·기타"><span>졸업 후</span></label>
             </div>
           </div>
           <div class="consent">
@@ -322,14 +323,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
                 <tr><th>수집 항목</th><td>이메일(필수), 이름·학교·전공·과정(선택)</td></tr>
                 <tr><th>이용 목적</th><td>Career Card 출시 안내와 초대장 발송</td></tr>
                 <tr><th>보유 기간</th><td>출시 안내 후 1년까지 보관하고 파기해요. 요청하면 즉시 삭제해요.</td></tr>
-                <tr><th>문의</th><td>TerraSpark · terraspark9@gmail.com</td></tr>
+                <tr><th>문의</th><td>TerraSpark, terraspark9@gmail.com</td></tr>
               </table>
               <p style="margin:8px 0 0">동의하지 않을 수 있지만, 그 경우 초대장을 보내 드릴 수 없어요.</p>
             </details>
           </div>
           <div class="err" id="agreeErr">개인정보 수집·이용에 동의해 주세요.</div>
           <div class="consent">
-            <label class="chk"><input type="checkbox" id="events"><span></span><div><b class="opt">(선택)</b> 커리어 행사·멘토링 소식도 받을래요</div></label>
+            <label class="chk"><input type="checkbox" id="events"><span></span><div><b class="opt">(선택)</b> 커리어 행사와 멘토링 소식도 받을래요</div></label>
           </div>
           <div class="hp" aria-hidden="true"><label>웹사이트 <input id="website" type="text" tabindex="-1" autocomplete="off"></label></div>
           <div class="form-err" id="formErr" role="alert">전송이 잘 안 됐어요. 네트워크를 확인하고 한 번만 더 눌러 주세요.</div>
