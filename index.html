@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Career Card · 출시 초대장 사전신청</title>
-<meta name="description" content="스펙이 생길 때마다 AI가 카드로 정리하고, HR 담당자가 먼저 제안하는 커리어 플랫폼. 사전신청하면 출시 초대장을 가장 먼저 보내 드려요. 학생 평생 무료.">
+<meta name="description" content="스펙이 생길 때마다 AI가 카드로 정리하고, HR 담당자가 먼저 제안하는 커리어 플랫폼. 사전신청하면 출시 초대장을 가장 먼저 보내드려요. 학생 평생 무료.">
 <meta name="theme-color" content="#07070c">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Career Card · 3초 포트폴리오, 24시간 채용 제안">
-<meta property="og:description" content="사전신청하면 출시 초대장을 가장 먼저 보내 드려요. 학생 평생 무료.">
+<meta property="og:description" content="사전신청하면 출시 초대장을 가장 먼저 보내드려요. 학생 평생 무료.">
 <meta property="og:image" content="https://terrasspark.github.io/careercard/img/og.png">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -40,7 +40,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .hero{position:relative;padding:36px 0 40px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:-20% -30% auto;height:120%;background:radial-gradient(50% 45% at 70% 55%,rgba(98,82,255,.38),transparent 70%),radial-gradient(40% 35% at 20% 30%,rgba(61,107,255,.22),transparent 70%);pointer-events:none}
 .hero .wrap{position:relative;display:grid;gap:28px}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border:1px solid rgba(255,225,77,.35);border-radius:99px;background:rgba(255,225,77,.07);font-size:14px;color:#d9dbea;max-width:100%;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px;border:1px solid rgba(255,225,77,.35);border-radius:99px;background:rgba(255,225,77,.07);font-size:14px;color:#d9dbea;max-width:100%;flex-wrap:wrap}
 .pill b{background:var(--yellow);color:#111;border-radius:99px;padding:6px 14px;font-size:16px;font-weight:900;letter-spacing:-.01em;box-shadow:0 0 0 4px rgba(255,225,77,.15),0 6px 24px -4px rgba(255,225,77,.55)}
 h1{font-size:clamp(34px,9.6vw,60px);line-height:1.14;letter-spacing:-.035em;margin:16px 0 0;font-weight:800}
 h1 .hl{position:relative;display:inline-block}
@@ -79,8 +79,8 @@ h1 .hl::after{content:"";position:absolute;left:-2px;right:-2px;bottom:.08em;hei
 /* feature sections */
 .feat{padding:72px 0 8px}
 .feat .wrap{display:grid;gap:32px;align-items:center}
-.tag{display:inline-flex;align-items:baseline;gap:10px;font-size:clamp(22px,5.6vw,28px);font-weight:800;color:#fff;letter-spacing:-.02em}
-.tag i{font-style:normal;font-size:1.25em;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:clamp(22px,5.6vw,28px);line-height:1;font-weight:800;color:#fff;letter-spacing:-.02em}
+.tag i{font-style:normal;font-size:1em;line-height:1;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:clamp(28px,7.4vw,44px);line-height:1.2;letter-spacing:-.03em;margin:8px 0 0;font-weight:800}
 .feat p{color:var(--mute);margin:14px 0 0;font-size:17px}
 .points{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
@@ -210,9 +210,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="pill"><b>학생 평생 무료</b>2027년 출시, 지금 사전신청 중</span>
+      <span class="pill"><b>학생 평생 무료</b></span>
       <h1><span class="hl grad">3초</span> 만에 포트폴리오 만들고,<br><span class="hl grad">24시간</span> 안에 채용 제안 받으세요.</h1>
-      <p class="lead">스펙이 생길 때마다 적기만 하면 AI가 카드로 정리해요. 쌓인 카드를 보고 기업 HR 담당자가 먼저 연락해요.</p>
+      <p class="lead">스펙이 생길 때마다 적기만 하면 AI가 카드로 정리해요.<br>쌓인 카드를 보고 기업 HR 담당자가 먼저 연락해요.</p>
       <a class="cta" href="#join">출시 초대장 먼저 받기
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
@@ -275,12 +275,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
     <div class="txt reveal">
       <span class="tag"><i>3</i>커뮤니티</span>
       <h2>혼자 고민하지 마세요,<br>같이 걷는 사람들이 있어요</h2>
-      <p>맞춤 공고 추천에, 현업 선배와 동료를 만나는 커리어 행사까지</p>
+      <p>맞춤 공고 추천에, 현업 선배와 동료를 만나는<br>커리어 행사까지</p>
       <ul class="points">
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#8b5cf6" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5" stroke="#c4a8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>다른 사람의 카드</b> 선배와 동료가 어떻게 쌓아 왔는지 구경해요</span></li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#8b5cf6" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5" stroke="#c4a8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>나와 비슷한 사람의 진로</b> 비슷한 포트폴리오를 가진 사람들이 어디를 준비하는지 추천해요</span></li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#8b5cf6" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5" stroke="#c4a8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>나에게 맞는 공고</b> 내 카드에 맞는 채용공고만 골라 알려 줘요</span></li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#8b5cf6" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5" stroke="#c4a8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>커리어 행사</b> 현업 선배와 동료를 만나는 자리를 1년 내내 열어요</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#8b5cf6" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5" stroke="#c4a8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>나에게 맞는 공고</b> 내 카드에 맞는 채용공고만 골라 추천해요</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#8b5cf6" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5" stroke="#c4a8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>진로 이야기</b> 나와 비슷한 진로를 가진 사람과 얘기 나눠요</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#8b5cf6" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5" stroke="#c4a8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>커리어 행사</b> 현업 선배와 동료를 만나는 자리에 참여하세요</span></li>
       </ul>
     </div>
     <div class="duo reveal" aria-hidden="true">
@@ -297,7 +296,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
       <div id="formView">
         <div class="perk"><span>학생 평생 무료</span><span>출시 초대장 1순위</span></div>
         <h2>지금 신청하면, <span class="grad">초대장</span>을<br>가장 먼저 보내드려요</h2>
-        <p class="sub">출시되는 날, 남겨 주신 이메일로 보내 드릴게요.</p>
+        <p class="sub">출시되는 날, 남겨주신 이메일로 보내드릴게요.</p>
         <form id="f" novalidate>
           <label class="f"><span>이름</span><input id="name" name="name" type="text" autocomplete="name" placeholder="홍길동" maxlength="40"></label>
           <label class="f"><span>이메일<em>*</em></span><input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required maxlength="120"></label>
@@ -325,7 +324,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
                 <tr><th>보유 기간</th><td>출시 안내 후 1년까지 보관하고 파기해요. 요청하면 즉시 삭제해요.</td></tr>
                 <tr><th>문의</th><td>TerraSpark, terraspark9@gmail.com</td></tr>
               </table>
-              <p style="margin:8px 0 0">동의하지 않을 수 있지만, 그 경우 초대장을 보내 드릴 수 없어요.</p>
+              <p style="margin:8px 0 0">동의하지 않을 수 있지만, 그 경우 초대장을 보내드릴 수 없어요.</p>
             </details>
           </div>
           <div class="err" id="agreeErr">개인정보 수집·이용에 동의해 주세요.</div>
@@ -345,7 +344,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
           <div class="tm" id="tMail"></div>
         </div>
         <h2>신청 완료! 곧 만나요</h2>
-        <p class="sub">출시되는 날 가장 먼저 연락드릴게요.<br>친구에게도 알려 주면 같이 받을 수 있어요.</p>
+        <p class="sub">출시되는 날 가장 먼저 연락드릴게요.<br>친구에게도 알려주면 같이 받을 수 있어요.</p>
         <button class="share" id="shareBtn" type="button">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.6 13.5l6.8 4m0-11-6.8 4M21 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM9 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm12 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
           친구에게 공유하기</button>
